@@ -1,0 +1,490 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Professional Services Portfolio</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+</head>
+<body>
+    <!-- Header Navigation -->
+    <header class="header" id="header">
+        <nav class="navbar">
+            <div class="nav-container">
+                <a href="#hero" class="nav-logo">
+                    <i class="fas fa-rocket"></i>
+                    <span>Portfolio</span>
+                </a>
+                
+                <ul class="nav-menu" id="navMenu">
+                    <li class="nav-item">
+                        <a href="#hero" class="nav-link" onclick="smoothScroll('hero')">Home</a>
+                    </li>
+                    <li class="nav-item">
+                        <a href="#services" class="nav-link" onclick="smoothScroll('services')">Services</a>
+                    </li>
+                    <li class="nav-item">
+                        <a href="#cta" class="nav-link" onclick="smoothScroll('cta')">Contact</a>
+                    </li>
+                    <li class="nav-item">
+                        <a href="#" class="nav-link">About</a>
+                    </li>
+                </ul>
+                
+                <div class="nav-controls">
+                    <!-- Theme Toggle Button -->
+                    <button class="theme-toggle" id="themeToggle" aria-label="Toggle dark mode">
+                        <i class="fas fa-moon"></i>
+                    </button>
+                    
+                    <div class="hamburger" id="hamburger">
+                        <span class="bar"></span>
+                        <span class="bar"></span>
+                        <span class="bar"></span>
+                    </div>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero" id="hero">
+        <!-- Floating Animation Elements -->
+        <div class="hero-floating-elements">
+            <div class="floating-shape"></div>
+            <div class="floating-shape"></div>
+            <div class="floating-shape"></div>
+            <div class="floating-shape"></div>
+            <div class="floating-shape"></div>
+        </div>
+        
+        <div class="hero-container">
+            <div class="hero-content" data-aos="fade-up" data-aos-duration="1000">
+                <h1 class="hero-title">Professional Services & Portfolio</h1>
+                <p class="hero-description">
+                    Delivering innovative solutions and exceptional results through creative design, 
+                    cutting-edge technology, and strategic thinking.
+                </p>
+                <button class="cta-button hero-cta" onclick="smoothScroll('services')">
+                    Explore Our Services
+                </button>
+            </div>
+            <div class="hero-image" data-aos="fade-left" data-aos-duration="1200">
+                <img src="https://images.unsplash.com/photo-1551434678-e076c223a692?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=2070&q=80" alt="Professional Services" />
+            </div>
+        </div>
+    </section>
+
+    <!-- Services/Portfolio Section -->
+    <section class="services" id="services">
+        <div class="container">
+            <div class="section-header" data-aos="fade-up">
+                <h2 class="section-title">Our Services & Portfolio</h2>
+                <p class="section-subtitle">Comprehensive solutions tailored to your needs</p>
+            </div>
+
+            <!-- Filter Buttons -->
+            <div class="filter-buttons" data-aos="fade-up" data-aos-delay="200">
+                <button class="filter-btn active" data-filter="all">All</button>
+                <button class="filter-btn" data-filter="design">Design</button>
+                <button class="filter-btn" data-filter="development">Development</button>
+                <button class="filter-btn" data-filter="marketing">Marketing</button>
+                <button class="filter-btn" data-filter="consulting">Consulting</button>
+            </div>
+
+            <!-- Services Grid -->
+            <div class="services-grid" id="servicesGrid">
+                <!-- Service Card 1 -->
+                <div class="service-card" data-category="design" data-aos="fade-up" data-aos-delay="300">
+                    <div class="card-image">
+                        <img src="https://images.unsplash.com/photo-1561070791-2526d30994b5?ixlib=rb-4.0.3&auto=format&fit=crop&w=1000&q=80" alt="Web Design">
+                        <div class="card-overlay">
+                            <button class="card-btn" onclick="openModal('modal1')">View Details</button>
+                        </div>
+                    </div>
+                    <div class="card-content">
+                        <div class="card-icon">
+                            <i class="fas fa-palette"></i>
+                        </div>
+                        <h3 class="card-title">Web Design</h3>
+                        <p class="card-description">Modern, responsive web designs that captivate your audience and drive conversions.</p>
+                        <a href="#" class="card-link">Learn More <i class="fas fa-arrow-right"></i></a>
+                    </div>
+                </div>
+
+                <!-- Service Card 2 -->
+                <div class="service-card" data-category="development" data-aos="fade-up" data-aos-delay="400">
+                    <div class="card-image">
+                        <img src="https://images.unsplash.com/photo-1461749280684-dccba630e2f6?ixlib=rb-4.0.3&auto=format&fit=crop&w=1000&q=80" alt="Web Development">
+                        <div class="card-overlay">
+                            <button class="card-btn" onclick="openModal('modal2')">View Details</button>
+                        </div>
+                    </div>
+                    <div class="card-content">
+                        <div class="card-icon">
+                            <i class="fas fa-code"></i>
+                        </div>
+                        <h3 class="card-title">Web Development</h3>
+                        <p class="card-description">Full-stack development solutions using the latest technologies and best practices.</p>
+                        <a href="#" class="card-link">Learn More <i class="fas fa-arrow-right"></i></a>
+                    </div>
+                </div>
+
+                <!-- Service Card 3 -->
+                <div class="service-card" data-category="marketing" data-aos="fade-up" data-aos-delay="500">
+                    <div class="card-image">
+                        <img src="https://images.unsplash.com/photo-1460925895917-afdab827c52f?ixlib=rb-4.0.3&auto=format&fit=crop&w=1000&q=80" alt="Digital Marketing">
+                        <div class="card-overlay">
+                            <button class="card-btn" onclick="openModal('modal3')">View Details</button>
+                        </div>
+                    </div>
+                    <div class="card-content">
+                        <div class="card-icon">
+                            <i class="fas fa-bullhorn"></i>
+                        </div>
+                        <h3 class="card-title">Digital Marketing</h3>
+                        <p class="card-description">Strategic marketing campaigns that boost your online presence and ROI.</p>
+                        <a href="#" class="card-link">Learn More <i class="fas fa-arrow-right"></i></a>
+                    </div>
+                </div>
+
+                <!-- Service Card 4 -->
+                <div class="service-card" data-category="design" data-aos="fade-up" data-aos-delay="600">
+                    <div class="card-image">
+                        <img src="https://images.unsplash.com/photo-1558655146-9f40138edfeb?ixlib=rb-4.0.3&auto=format&fit=crop&w=1000&q=80" alt="Branding">
+                        <div class="card-overlay">
+                            <button class="card-btn" onclick="openModal('modal4')">View Details</button>
+                        </div>
+                    </div>
+                    <div class="card-content">
+                        <div class="card-icon">
+                            <i class="fas fa-star"></i>
+                        </div>
+                        <h3 class="card-title">Brand Identity</h3>
+                        <p class="card-description">Comprehensive branding solutions that make your business stand out from the competition.</p>
+                        <a href="#" class="card-link">Learn More <i class="fas fa-arrow-right"></i></a>
+                    </div>
+                </div>
+
+                <!-- Service Card 5 -->
+                <div class="service-card" data-category="development" data-aos="fade-up" data-aos-delay="700">
+                    <div class="card-image">
+                        <img src="https://images.unsplash.com/photo-1551650975-87deedd944c3?ixlib=rb-4.0.3&auto=format&fit=crop&w=1000&q=80" alt="Mobile Development">
+                        <div class="card-overlay">
+                            <button class="card-btn" onclick="openModal('modal5')">View Details</button>
+                        </div>
+                    </div>
+                    <div class="card-content">
+                        <div class="card-icon">
+                            <i class="fas fa-mobile-alt"></i>
+                        </div>
+                        <h3 class="card-title">Mobile Development</h3>
+                        <p class="card-description">Native and cross-platform mobile apps that deliver exceptional user experiences.</p>
+                        <a href="#" class="card-link">Learn More <i class="fas fa-arrow-right"></i></a>
+                    </div>
+                </div>
+
+                <!-- Service Card 6 -->
+                <div class="service-card" data-category="consulting" data-aos="fade-up" data-aos-delay="800">
+                    <div class="card-image">
+                        <img src="https://images.unsplash.com/photo-1454165804606-c3d57bc86b40?ixlib=rb-4.0.3&auto=format&fit=crop&w=1000&q=80" alt="Business Consulting">
+                        <div class="card-overlay">
+                            <button class="card-btn" onclick="openModal('modal6')">View Details</button>
+                        </div>
+                    </div>
+                    <div class="card-content">
+                        <div class="card-icon">
+                            <i class="fas fa-chart-line"></i>
+                        </div>
+                        <h3 class="card-title">Business Consulting</h3>
+                        <p class="card-description">Strategic consulting services to optimize your business processes and growth.</p>
+                        <a href="#" class="card-link">Learn More <i class="fas fa-arrow-right"></i></a>
+                    </div>
+                </div>
+
+                <!-- Service Card 7 -->
+                <div class="service-card" data-category="design" data-aos="fade-up" data-aos-delay="900">
+                    <div class="card-image">
+                        <img src="https://images.unsplash.com/photo-1559136555-9303baea8ebd?ixlib=rb-4.0.3&auto=format&fit=crop&w=1000&q=80" alt="UI/UX Design">
+                        <div class="card-overlay">
+                            <button class="card-btn" onclick="openModal('modal7')">View Details</button>
+                        </div>
+                    </div>
+                    <div class="card-content">
+                        <div class="card-icon">
+                            <i class="fas fa-drafting-compass"></i>
+                        </div>
+                        <h3 class="card-title">UI/UX Design</h3>
+                        <p class="card-description">User-centered design solutions that enhance usability and customer satisfaction.</p>
+                        <a href="#" class="card-link">Learn More <i class="fas fa-arrow-right"></i></a>
+                    </div>
+                </div>
+
+                <!-- Service Card 8 -->
+                <div class="service-card" data-category="marketing" data-aos="fade-up" data-aos-delay="1000">
+                    <div class="card-image">
+                        <img src="https://images.unsplash.com/photo-1533750516457-a7f992034fec?ixlib=rb-4.0.3&auto=format&fit=crop&w=1000&q=80" alt="SEO Services">
+                        <div class="card-overlay">
+                            <button class="card-btn" onclick="openModal('modal8')">View Details</button>
+                        </div>
+                    </div>
+                    <div class="card-content">
+                        <div class="card-icon">
+                            <i class="fas fa-search"></i>
+                        </div>
+                        <h3 class="card-title">SEO Optimization</h3>
+                        <p class="card-description">Advanced SEO strategies to improve your search rankings and organic traffic.</p>
+                        <a href="#" class="card-link">Learn More <i class="fas fa-arrow-right"></i></a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Call-to-Action Section -->
+    <section class="cta-section" id="cta">
+        <div class="container">
+            <div class="cta-content" data-aos="fade-up">
+                <h2 class="cta-title">Ready to Start Your Next Project?</h2>
+                <p class="cta-description">
+                    Let's collaborate to bring your vision to life. Get in touch with us today 
+                    and discover how we can help your business grow and succeed.
+                </p>
+                <div class="cta-buttons">
+                    <button class="cta-button primary">Get Started</button>
+                    <button class="cta-button secondary">View More Work</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Modal Templates -->
+    <div class="modal" id="modal1">
+        <div class="modal-content">
+            <span class="modal-close" onclick="closeModal('modal1')">&times;</span>
+            <h3>Web Design Services</h3>
+            <img src="https://images.unsplash.com/photo-1561070791-2526d30994b5?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" alt="Web Design Details">
+            <p>Our web design services focus on creating visually stunning, user-friendly websites that convert visitors into customers. We use the latest design trends and technologies to ensure your website stands out in today's competitive digital landscape.</p>
+            <ul>
+                <li>Responsive Design</li>
+                <li>User Experience Optimization</li>
+                <li>Custom Graphics & Layouts</li>
+                <li>Performance Optimization</li>
+            </ul>
+            <button class="cta-button">Contact Us</button>
+        </div>
+    </div>
+
+    <div class="modal" id="modal2">
+        <div class="modal-content">
+            <span class="modal-close" onclick="closeModal('modal2')">&times;</span>
+            <h3>Web Development</h3>
+            <img src="https://images.unsplash.com/photo-1461749280684-dccba630e2f6?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" alt="Web Development Details">
+            <p>Full-stack web development using modern frameworks and technologies. We build scalable, secure, and high-performance web applications tailored to your business needs.</p>
+            <ul>
+                <li>Frontend Development (React, Vue, Angular)</li>
+                <li>Backend Development (Node.js, Python, PHP)</li>
+                <li>Database Design & Management</li>
+                <li>API Development & Integration</li>
+            </ul>
+            <button class="cta-button">Contact Us</button>
+        </div>
+    </div>
+
+    <div class="modal" id="modal3">
+        <div class="modal-content">
+            <span class="modal-close" onclick="closeModal('modal3')">&times;</span>
+            <h3>Digital Marketing</h3>
+            <img src="https://images.unsplash.com/photo-1460925895917-afdab827c52f?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" alt="Digital Marketing Details">
+            <p>Comprehensive digital marketing strategies that drive traffic, generate leads, and increase conversions. We use data-driven approaches to maximize your ROI.</p>
+            <ul>
+                <li>Social Media Marketing</li>
+                <li>Pay-Per-Click Advertising</li>
+                <li>Content Marketing</li>
+                <li>Email Marketing Campaigns</li>
+            </ul>
+            <button class="cta-button">Contact Us</button>
+        </div>
+    </div>
+
+    <div class="modal" id="modal4">
+        <div class="modal-content">
+            <span class="modal-close" onclick="closeModal('modal4')">&times;</span>
+            <h3>Brand Identity</h3>
+            <img src="https://images.unsplash.com/photo-1558655146-9f40138edfeb?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" alt="Brand Identity Details">
+            <p>Complete brand identity solutions that help your business establish a strong, memorable presence in the market. From logo design to brand guidelines.</p>
+            <ul>
+                <li>Logo Design & Brand Mark</li>
+                <li>Brand Guidelines & Style Guide</li>
+                <li>Marketing Materials Design</li>
+                <li>Brand Strategy Consulting</li>
+            </ul>
+            <button class="cta-button">Contact Us</button>
+        </div>
+    </div>
+
+    <div class="modal" id="modal5">
+        <div class="modal-content">
+            <span class="modal-close" onclick="closeModal('modal5')">&times;</span>
+            <h3>Mobile Development</h3>
+            <img src="https://images.unsplash.com/photo-1551650975-87deedd944c3?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" alt="Mobile Development Details">
+            <p>Native and cross-platform mobile application development for iOS and Android. We create apps that provide exceptional user experiences and drive engagement.</p>
+            <ul>
+                <li>iOS App Development (Swift)</li>
+                <li>Android App Development (Kotlin)</li>
+                <li>Cross-platform Apps (React Native, Flutter)</li>
+                <li>App Store Optimization</li>
+            </ul>
+            <button class="cta-button">Contact Us</button>
+        </div>
+    </div>
+
+    <div class="modal" id="modal6">
+        <div class="modal-content">
+            <span class="modal-close" onclick="closeModal('modal6')">&times;</span>
+            <h3>Business Consulting</h3>
+            <img src="https://images.unsplash.com/photo-1454165804606-c3d57bc86b40?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" alt="Business Consulting Details">
+            <p>Strategic business consulting services to help you optimize operations, improve efficiency, and drive sustainable growth in your industry.</p>
+            <ul>
+                <li>Process Optimization</li>
+                <li>Digital Transformation</li>
+                <li>Market Research & Analysis</li>
+                <li>Growth Strategy Development</li>
+            </ul>
+            <button class="cta-button">Contact Us</button>
+        </div>
+    </div>
+
+    <div class="modal" id="modal7">
+        <div class="modal-content">
+            <span class="modal-close" onclick="closeModal('modal7')">&times;</span>
+            <h3>UI/UX Design</h3>
+            <img src="https://images.unsplash.com/photo-1559136555-9303baea8ebd?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" alt="UI/UX Design Details">
+            <p>User-centered design solutions that focus on creating intuitive, engaging experiences that delight users and achieve business objectives.</p>
+            <ul>
+                <li>User Research & Testing</li>
+                <li>Wireframing & Prototyping</li>
+                <li>Interface Design</li>
+                <li>Usability Testing</li>
+            </ul>
+            <button class="cta-button">Contact Us</button>
+        </div>
+    </div>
+
+    <div class="modal" id="modal8">
+        <div class="modal-content">
+            <span class="modal-close" onclick="closeModal('modal8')">&times;</span>
+            <h3>SEO Optimization</h3>
+            <img src="https://images.unsplash.com/photo-1533750516457-a7f992034fec?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" alt="SEO Services Details">
+            <p>Advanced SEO strategies and techniques to improve your website's visibility, search rankings, and organic traffic from search engines.</p>
+            <ul>
+                <li>Keyword Research & Analysis</li>
+                <li>On-page SEO Optimization</li>
+                <li>Technical SEO Audits</li>
+                <li>Link Building Strategies</li>
+            </ul>
+            <button class="cta-button">Contact Us</button>
+        </div>
+    </div>
+
+    <!-- Footer Section -->
+    <footer class="footer" id="footer">
+        <div class="footer-container">
+            <div class="footer-content">
+                <!-- Footer Logo & Description -->
+                <div class="footer-section">
+                    <div class="footer-logo">
+                        <i class="fas fa-rocket"></i>
+                        <span>Portfolio</span>
+                    </div>
+                    <p class="footer-description">
+                        Delivering innovative solutions and exceptional results through creative design, 
+                        cutting-edge technology, and strategic thinking.
+                    </p>
+                    <div class="social-links">
+                        <a href="#" class="social-link" aria-label="Facebook">
+                            <i class="fab fa-facebook-f"></i>
+                        </a>
+                        <a href="#" class="social-link" aria-label="Twitter">
+                            <i class="fab fa-twitter"></i>
+                        </a>
+                        <a href="#" class="social-link" aria-label="LinkedIn">
+                            <i class="fab fa-linkedin-in"></i>
+                        </a>
+                        <a href="#" class="social-link" aria-label="Instagram">
+                            <i class="fab fa-instagram"></i>
+                        </a>
+                        <a href="#" class="social-link" aria-label="GitHub">
+                            <i class="fab fa-github"></i>
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Quick Links -->
+                <div class="footer-section">
+                    <h4 class="footer-title">Quick Links</h4>
+                    <ul class="footer-links">
+                        <li><a href="#hero" onclick="smoothScroll('hero')">Home</a></li>
+                        <li><a href="#services" onclick="smoothScroll('services')">Services</a></li>
+                        <li><a href="#cta" onclick="smoothScroll('cta')">Contact</a></li>
+                        <li><a href="#">About Us</a></li>
+                        <li><a href="#">Portfolio</a></li>
+                    </ul>
+                </div>
+
+                <!-- Services -->
+                <div class="footer-section">
+                    <h4 class="footer-title">Services</h4>
+                    <ul class="footer-links">
+                        <li><a href="#">Web Design</a></li>
+                        <li><a href="#">Web Development</a></li>
+                        <li><a href="#">Digital Marketing</a></li>
+                        <li><a href="#">Brand Identity</a></li>
+                        <li><a href="#">UI/UX Design</a></li>
+                    </ul>
+                </div>
+
+                <!-- Contact Info -->
+                <div class="footer-section">
+                    <h4 class="footer-title">Get in Touch</h4>
+                    <div class="contact-info">
+                        <div class="contact-item">
+                            <i class="fas fa-envelope"></i>
+                            <span>hello@portfolio.com</span>
+                        </div>
+                        <div class="contact-item">
+                            <i class="fas fa-phone"></i>
+                            <span>+1 (555) 123-4567</span>
+                        </div>
+                        <div class="contact-item">
+                            <i class="fas fa-map-marker-alt"></i>
+                            <span>123 Business Ave, Suite 100<br>New York, NY 10001</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Footer Bottom -->
+            <div class="footer-bottom">
+                <div class="footer-bottom-content">
+                    <p class="copyright">
+                        &copy; 2024 Portfolio. All rights reserved. | 
+                        <a href="#">Privacy Policy</a> | 
+                        <a href="#">Terms of Service</a>
+                    </p>
+                    <p class="built-with">
+                        Built with ❤️ using modern web technologies
+                    </p>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Scripts -->
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>
